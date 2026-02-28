@@ -1,19 +1,11 @@
 set title  " Muestra el nombre del archivo en la ventana de la terminal
-<<<<<<< HEAD
 set number " Para mostrar el número de línea en el que nos encontramos
-=======
->>>>>>> origin/main
 set relativenumber  " Muestra los números de las líneas
 
 set nowrap  " No dividir la línea si es muy larga
 
 set cursorline  " Resalta la línea actual
 
-<<<<<<< HEAD
-=======
-set colorcolumn=120  " Muestra la columna límite a 120 caracteres
-
->>>>>>> origin/main
 " Indentación a 2 espacios
 set tabstop=2
 set shiftwidth=2
